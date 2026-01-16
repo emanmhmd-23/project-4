@@ -1,0 +1,21 @@
+img{
+    cursor: pointer;
+}
+
+.inner{
+    bottom: 10px;
+    width: 80%;
+    left: 10%;
+}
+
+#light-box{
+    background-color: rgba(0,0,0,0.2);
+    z-index: 999;
+}
+.main-box{
+    background-image: url("../images/portfolio-2.jpg");
+    background-position: center;
+    background-size: cover;
+    width: 600px;
+    height: 400px;
+}
